@@ -12,7 +12,7 @@
 
 - **People**: browse the list below or the [web catalog](https://younatics.github.io/MotionBook/) with previews.
 - **Agents and tools**: read [`catalog.json`](catalog.json) (schema: [`schema/catalog.schema.json`](schema/catalog.schema.json)) or [`llms.txt`](llms.txt). Everything on this page is generated from that file by `scripts/render.py`.
-- **Freshness**: GitHub numbers refreshed `2026-11-23` by the weekly [refresh workflow](.github/workflows/refresh.yml); 17 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
+- **Freshness**: GitHub numbers refreshed `2026-11-30` by the weekly [refresh workflow](.github/workflows/refresh.yml); 17 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
 
 ## Use it from an agent
 
@@ -42,7 +42,7 @@ Grouped by category, sorted by stars. ★ = GitHub stars · ⟳ = last push · b
 ### Animation
 
 #### [Lottie](https://github.com/airbnb/lottie-ios)
-Airbnb · ★ 27K · ⟳ 2026-10 · Apache-2.0 · tag `4.6.1`
+Airbnb · ★ 27K · ⟳ 2026-11 · Apache-2.0 · tag `4.6.1`
 
 Render After Effects animations natively and keep product motion consistent across screens.
 
@@ -51,7 +51,7 @@ Render After Effects animations natively and keep product motion consistent acro
 `▶ Live demo in the app` · `SPM` · [preview GIF](motion-book/Lottie.gif) · `.package(url: "https://github.com/airbnb/lottie-ios", from: "4.6.1")`
 
 #### [Pop](https://github.com/facebookarchive/pop)
-Facebook · ★ 20K · ⟳ 2020-01 · BSD-3-Clause · tag `1.0.11`
+Facebook · ★ 19K · ⟳ 2020-01 · BSD-3-Clause · tag `1.0.11`
 
 Classic extensible animation primitives for spring and decay motion in UIKit apps.
 
@@ -213,13 +213,13 @@ Nice gradient animated label that enable an easy way to add a shimmering effect
 `CocoaPods` · `Carthage` · [preview GIF](motion-book/AnimatedMaskLabel.gif)
 
 #### [Vortex](https://github.com/twostraws/Vortex)
-twostraws · ★ 1.6K · ⟳ 2026-11 · MIT · tag `1.0.5`
+twostraws · ★ 1.6K · ⟳ 2026-11 · MIT · tag `1.0.6`
 
 High-performance particle effects for SwiftUI.
 
 <sub>swiftui · particles · effects · confetti · snow · fireworks</sub>
 
-`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Vortex.gif) · `.package(url: "https://github.com/twostraws/Vortex", from: "1.0.5")`
+`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Vortex.gif) · `.package(url: "https://github.com/twostraws/Vortex", from: "1.0.6")`
 
 #### [Motion (b3ll)](https://github.com/b3ll/Motion)
 b3ll · ★ 1.5K · ⟳ 2024-10 · BSD-2-Clause · tag `v0.1.5`
@@ -258,7 +258,7 @@ G..lit...c...hing UILa..bel fo..r iO...S
 `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/GlitchLabel.gif) · `.package(url: "https://github.com/kciter/GlitchLabel", from: "2.1.0")`
 
 #### [Windless](https://github.com/ParkGwangBeom/Windless)
-Interactive-Studio · ★ 947 · ⟳ 2022-07 · MIT · tag `0.1.5`
+Interactive-Studio · ★ 948 · ⟳ 2022-07 · MIT · tag `0.1.5`
 
 Windless makes it easy to implement invisible layout loading view.
 
@@ -267,7 +267,7 @@ Windless makes it easy to implement invisible layout loading view.
 `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/Windless.gif) · `.package(url: "https://github.com/ParkGwangBeom/Windless", from: "0.1.5")`
 
 #### [Highlighter](https://github.com/younatics/Highlighter)
-younatics · ★ 922 · ⟳ 2026-10 · MIT · tag `2.1.1`
+younatics · ★ 921 · ⟳ 2026-10 · MIT · tag `2.1.1`
 
 🖍Highlight whatever you want! Highlighter will magically find UI objects such as UILabel, UITextView, UITexTfield, UIButton in your UITableViewCell or other Class.
 
@@ -276,13 +276,13 @@ younatics · ★ 922 · ⟳ 2026-10 · MIT · tag `2.1.1`
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/Highlighter.gif) · `.package(url: "https://github.com/younatics/Highlighter", from: "2.1.1")`
 
 #### [rive-ios](https://github.com/rive-app/rive-ios)
-rive-app · ★ 863 · ⟳ 2026-11 · MIT · tag `6.30.1`
+rive-app · ★ 863 · ⟳ 2026-11 · MIT · tag `6.31.0`
 
 iOS runtime for Rive
 
 <sub>rive · runtime · vector · animation · state machine · interactive</sub>
 
-`▶ Live demo in the app` · `SPM` · [preview GIF](motion-book/rive-ios.gif) · `.package(url: "https://github.com/rive-app/rive-ios", from: "6.30.1")`
+`▶ Live demo in the app` · `SPM` · [preview GIF](motion-book/rive-ios.gif) · `.package(url: "https://github.com/rive-app/rive-ios", from: "6.31.0")`
 
 #### [Liquid](https://github.com/maustinstar/liquid)
 maustinstar · ★ 855 · ⟳ 2024-08 · MIT · tag `v0.0.2`
@@ -476,13 +476,13 @@ A Material-inspired motion engine for transitions, transforms, and interactive p
 `SPM` · `Inactive since 2020` · `.package(url: "https://github.com/CosmicMind/Motion", from: "3.1.3")`
 
 #### [Transmission](https://github.com/nathantannar4/Transmission)
-nathantannar4 · ★ 1.2K · ⟳ 2026-11 · BSD-2-Clause · tag `3.1.0`
+nathantannar4 · ★ 1.2K · ⟳ 2026-11 · BSD-2-Clause · tag `3.2.0`
 
 Bridges UIKit presentation APIs to a SwiftUI API so you can use presentation controllers, interactive transitions and more.
 
 <sub>swiftui · presentation · transition · modal · uikit bridge · sheet</sub>
 
-`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Transmission.gif) · `.package(url: "https://github.com/nathantannar4/Transmission", from: "3.1.0")`
+`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Transmission.gif) · `.package(url: "https://github.com/nathantannar4/Transmission", from: "3.2.0")`
 
 #### [JTMaterialTransition](https://github.com/johnvuko/JTMaterialTransition)
 jonathantribouharet · ★ 947 · ⟳ 2019-01 · MIT · tag `2.0.3`
@@ -658,7 +658,7 @@ Shiny uses your gyroscope to simulate lighting and motion effects on colors. Wor
 `▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Shiny.gif) · `.package(url: "https://github.com/maustinstar/shiny", from: "0.0.1")`
 
 #### [AIFlatSwitch](https://github.com/cocoatoucher/AIFlatSwitch)
-cocoatoucher · ★ 963 · ⟳ 2022-06 · MIT · tag `1.0.8`
+cocoatoucher · ★ 964 · ⟳ 2022-06 · MIT · tag `1.0.8`
 
 A smooth, nice looking and IBDesignable flat design switch for iOS. Can be used instead of UISwitch. Inspired by Creativedash's Dribbble post
 
@@ -1046,7 +1046,7 @@ A rubber animation pagecontrol
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/TKRubberIndicator.gif) · `.package(url: "https://github.com/tbxark/TKRubberIndicator", from: "2.0.0")`
 
 #### [BusyNavigationBar](https://github.com/gmertk/BusyNavigationBar)
-gmertk · ★ 978 · ⟳ 2017-05 · MIT · tag `2.0.0`
+gmertk · ★ 977 · ⟳ 2017-05 · MIT · tag `2.0.0`
 
 A UINavigationBar extension to show loading effects above navigation bar's background.
 
