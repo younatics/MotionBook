@@ -1,6 +1,6 @@
 # MotionBook
 
-> Catalog of 112 open-source iOS motion, transition and UI libraries, maintained by younatics. The MotionBook iOS app runs 64 of them live. Stats as of 2026-11-30.
+> Catalog of 112 open-source iOS motion, transition and UI libraries, maintained by younatics. The MotionBook iOS app runs 64 of them live. Stats as of 2026-12-07.
 
 Use catalog.json for structured data (schema in schema/catalog.schema.json). Each entry has stars, last push, license, latest tag, install lines (SPM / CocoaPods / Carthage), a live-demo flag and the Xcode version it was last verified with. Entries with a live demo also carry `usage`: a minimal Swift snippet copied from the demo source, so it compiles against the pinned version; the same snippet is shown under the library below. Every entry has `tags`: plain search words for what the library does (component names, behaviours, look-alikes such as tinder or apple music), listed after the summary.
 
@@ -16,7 +16,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
 
 ### Animation
 
-- [Lottie](https://github.com/airbnb/lottie-ios): Render After Effects animations natively and keep product motion consistent across screens. (27K stars, pushed 2026-11-24; live demo, SPM; tags: vector, after effects, json, animation, bodymovin, keyframes)
+- [Lottie](https://github.com/airbnb/lottie-ios): Render After Effects animations natively and keep product motion consistent across screens. (27K stars, pushed 2026-11-30; live demo, SPM; tags: vector, after effects, json, animation, bodymovin, keyframes)
   LottieAnimationView plays an exported JSON animation; set loop mode or play a progress range.
   ```swift
   private let animationView = LottieAnimationView()
@@ -199,7 +199,6 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
   [self.shineLabel shine];
   ```
 - [YLGIFImage](https://github.com/liyong03/YLGIFImage): Asynchronized GIF image class and Image viewer supporting play/stop GIF images. It just use very less memory. Following GIF usually will cost almost 600MB memory if it is fully decoded (800x600x389x4 Bytes), but using YLGIFImage, it just use about 30MB memory. (1.8K stars, pushed 2020-12-19; CocoaPods, inactive; tags: gif, image, image viewer, animated image, memory, objective-c)
-- [AnimatedMaskLabel](https://github.com/jogendra/LoadingShimmer): Nice gradient animated label that enable an easy way to add a shimmering effect (1.6K stars, pushed 2022-10-22; CocoaPods, Carthage; tags: label, text, gradient, shimmer, slide to unlock)
 - [Vortex](https://github.com/twostraws/Vortex): High-performance particle effects for SwiftUI. (1.6K stars, pushed 2026-11-25; live demo, SwiftUI, SPM; tags: swiftui, particles, effects, confetti, snow, fireworks)
   VortexView renders a particle system (built-in presets or custom) from tagged particle views; the reader proxy bursts on demand.
   ```swift
@@ -213,6 +212,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
 
   Button("Burst") { proxy.burst() }
   ```
+- [AnimatedMaskLabel](https://github.com/jogendra/LoadingShimmer): Nice gradient animated label that enable an easy way to add a shimmering effect (1.6K stars, pushed 2022-10-22; CocoaPods, Carthage; tags: label, text, gradient, shimmer, slide to unlock)
 - [Motion (b3ll)](https://github.com/b3ll/Motion): Animation engine for gesturally-driven user interfaces, animations, and interactions on iOS, macOS, and tvOS. (1.5K stars, pushed 2024-10-19; live demo, SPM; tags: spring, gesture, engine, animation engine, interruptible, interactive)
   A SpringAnimation drives a value; update it while dragging, then hand over the velocity and start.
   ```swift
@@ -252,7 +252,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
       (view as? Highlightable)?.highlight(text: query, normal: normal, highlight: highlight)
   }
   ```
-- [rive-ios](https://github.com/rive-app/rive-ios): iOS runtime for Rive (863 stars, pushed 2026-11-30; live demo, SPM; tags: rive, runtime, vector, animation, state machine, interactive)
+- [rive-ios](https://github.com/rive-app/rive-ios): iOS runtime for Rive (864 stars, pushed 2026-12-07; live demo, SPM; tags: rive, runtime, vector, animation, state machine, interactive)
   RiveViewModel loads a .riv file; its view plays the animation and the model controls playback.
   ```swift
   @StateObject private var logo = RiveViewModel(fileName: "rive_animation_logo", in: .module)
@@ -268,7 +268,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
       tree.play()
   }
   ```
-- [Liquid](https://github.com/maustinstar/liquid): Create a playful backsplash in SwiftUI. (855 stars, pushed 2024-08-19; live demo, SwiftUI, SPM; tags: swiftui, blob, backsplash, shapes, animation, background)
+- [Liquid](https://github.com/maustinstar/liquid): Create a playful backsplash in SwiftUI. (854 stars, pushed 2024-08-19; live demo, SwiftUI, SPM; tags: swiftui, blob, backsplash, shapes, animation, background)
   Liquid() is a morphing blob view; samples and period control the shape and speed.
   ```swift
   Liquid()
@@ -285,7 +285,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
   Liquid(samples: 12, period: 4).frame(width: 90, height: 90).foregroundColor(.teal)
   ```
 - [URWeatherView](https://github.com/Urtaq/URWeatherView): Show the weather effects onto view written in Swift3 (445 stars, pushed 2019-01-07; CocoaPods, Carthage, inactive; tags: weather, effects, rain, snow, shader, particles)
-- [AnimateText](https://github.com/jasudev/AnimateText): This library for animating text. Developed with SwiftUI. This library supports iOS/macOS. (433 stars, pushed 2024-02-13; live demo, SwiftUI, SPM; tags: swiftui, text, animation, text animation, typing, typography)
+- [AnimateText](https://github.com/jasudev/AnimateText): This library for animating text. Developed with SwiftUI. This library supports iOS/macOS. (434 stars, pushed 2024-02-13; live demo, SwiftUI, SPM; tags: swiftui, text, animation, text animation, typing, typography)
   AnimateText<Effect> animates a bound string letter by letter; reset the text to replay.
   ```swift
   case 0: AnimateText<ATCurtainEffect>($text)
@@ -394,7 +394,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
 - [PinterestSwift](https://github.com/demonnico/PinterestSwift): This is a Swift based demo project to show how to make the transition Pinterest liked. (1.9K stars, pushed 2020-06-15; inactive; tags: transition, pinterest, collection view, zoom, navigation)
 - [CKWaveCollectionViewTransition](https://github.com/CezaryKopacz/CKWaveCollectionViewTransition): Cool wave like transition between two or more UICollectionView (1.8K stars, pushed 2019-10-13; CocoaPods, inactive; tags: transition, collection view, wave, navigation)
 - [Motion](https://github.com/CosmicMind/Motion): A Material-inspired motion engine for transitions, transforms, and interactive presentation work. (1.8K stars, pushed 2020-01-28; SPM, inactive; tags: material, transition, layout, animation engine, material design)
-- [Transmission](https://github.com/nathantannar4/Transmission): Bridges UIKit presentation APIs to a SwiftUI API so you can use presentation controllers, interactive transitions and more. (1.2K stars, pushed 2026-11-29; live demo, SwiftUI, SPM; tags: swiftui, presentation, transition, modal, uikit bridge, sheet)
+- [Transmission](https://github.com/nathantannar4/Transmission): Bridges UIKit presentation APIs to a SwiftUI API so you can use presentation controllers, interactive transitions and more. (1.2K stars, pushed 2026-12-04; live demo, SwiftUI, SPM; tags: swiftui, presentation, transition, modal, uikit bridge, sheet)
   PresentationLink presents SwiftUI content with UIKit transitions; the destination dismisses through the presentation coordinator.
   ```swift
   PresentationLink(transition: .toast, isPresented: $showToast) {
@@ -670,7 +670,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
       mediaItems[min(index, mediaItems.count - 1)]
   }
   ```
-- [FluidGradient](https://github.com/Cindori/FluidGradient): A fluid, animated gradient implemented with CoreAnimation and SwiftUI. (444 stars, pushed 2024-03-14; live demo, SwiftUI, SPM; tags: swiftui, gradient, background, mesh, animation)
+- [FluidGradient](https://github.com/Cindori/FluidGradient): A fluid, animated gradient implemented with CoreAnimation and SwiftUI. (445 stars, pushed 2024-03-14; live demo, SwiftUI, SPM; tags: swiftui, gradient, background, mesh, animation)
   FluidGradient animates blurred colour blobs; tune blobs, highlights, speed and blur.
   ```swift
   FluidGradient(
@@ -696,7 +696,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
       self.tabBarItem.badgeValue = nil
   }
   ```
-- [CYLTabBarController](https://github.com/ChenYilong/CYLTabBarController): Customisable tab bar controller with a raised centre button, badges and animated tab items. (7.1K stars, pushed 2026-11-30; SPM; tags: tabbar, uikit, badge, tab bar, center button, objective-c)
+- [CYLTabBarController](https://github.com/ChenYilong/CYLTabBarController): Customisable tab bar controller with a raised centre button, badges and animated tab items. (7.1K stars, pushed 2026-12-07; SPM; tags: tabbar, uikit, badge, tab bar, center button, objective-c)
 - [SideMenu](https://github.com/jonkykong/SideMenu): Simple side menu control for iOS in Swift inspired by Facebook. Right and Left sides. No coding required. iOS 8+. (5.8K stars, pushed 2023-02-09; live demo, SPM, CocoaPods, Carthage; tags: side menu, drawer, navigation, hamburger, menu, storyboard)
   Configure SideMenuManager with the menu navigation controllers, gestures and presentation mode.
   ```swift
@@ -794,7 +794,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
                                     kCRToastAnimationOutDirectionKey          : @(self.segToDirection.selectedSegmentIndex),
                                     kCRToastNotificationPreferredPaddingKey   : @(self.sliderPadding.value)} mutableCopy];
   ```
-- [PopupView](https://github.com/exyte/PopupView): Toasts and popups library written with SwiftUI (4.1K stars, pushed 2026-11-06; live demo, SwiftUI, SPM; tags: swiftui, toast, popup, banner, notification)
+- [PopupView](https://github.com/exyte/PopupView): Toasts and popups library written with SwiftUI (4.1K stars, pushed 2026-12-06; live demo, SwiftUI, SPM; tags: swiftui, toast, popup, banner, notification)
   Attach .popup to any view; the customize closure picks type, position, animation, auto-hide and display mode.
   ```swift
   .popup(isPresented: $showFloater) {
@@ -977,8 +977,8 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
   .gridAnimation(.easeInOut(duration: 0.5))
   ```
 - [GSKStretchyHeaderView](https://github.com/gskbyte/GSKStretchyHeaderView): GSKStretchyHeaderView is an implementation of the stretchy header paradigm as seen on many apps, like Twitter, Spotify or airbnb. (1.7K stars, pushed 2024-08-06; CocoaPods, Carthage; tags: stretchy header, parallax, header, table view, collection view, scroll)
-- [SwiftSpreadsheet](https://github.com/stuffrabbit/SwiftSpreadsheet): Spreadsheet CollectionViewLayout in Swift. Fully customizable. (637 stars, pushed 2019-10-15; SPM, CocoaPods, inactive; tags: spreadsheet, table, grid, collection view, layout)
-- [MMCardView](https://github.com/MillmanY/MMCardView): Custom CollectionView like Wallet App (564 stars, pushed 2021-10-13; CocoaPods; tags: card, wallet, collection view, stack, passbook)
+- [SwiftSpreadsheet](https://github.com/stuffrabbit/SwiftSpreadsheet): Spreadsheet CollectionViewLayout in Swift. Fully customizable. (636 stars, pushed 2019-10-15; SPM, CocoaPods, inactive; tags: spreadsheet, table, grid, collection view, layout)
+- [MMCardView](https://github.com/MillmanY/MMCardView): Custom CollectionView like Wallet App (563 stars, pushed 2021-10-13; CocoaPods; tags: card, wallet, collection view, stack, passbook)
 
 ### Table View
 

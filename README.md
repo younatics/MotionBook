@@ -12,7 +12,7 @@
 
 - **People**: browse the list below or the [web catalog](https://younatics.github.io/MotionBook/) with previews.
 - **Agents and tools**: read [`catalog.json`](catalog.json) (schema: [`schema/catalog.schema.json`](schema/catalog.schema.json)) or [`llms.txt`](llms.txt). Everything on this page is generated from that file by `scripts/render.py`.
-- **Freshness**: GitHub numbers refreshed `2026-11-30` by the weekly [refresh workflow](.github/workflows/refresh.yml); 17 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
+- **Freshness**: GitHub numbers refreshed `2026-12-07` by the weekly [refresh workflow](.github/workflows/refresh.yml); 17 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
 
 ## Use it from an agent
 
@@ -203,15 +203,6 @@ Asynchronized GIF image class and Image viewer supporting play/stop GIF images. 
 
 `CocoaPods` · `Inactive since 2020` · [preview GIF](motion-book/YLGIFImage.gif)
 
-#### [AnimatedMaskLabel](https://github.com/jogendra/LoadingShimmer)
-imjog · ★ 1.6K · ⟳ 2022-10 · MIT · tag `1.0.3`
-
-Nice gradient animated label that enable an easy way to add a shimmering effect
-
-<sub>label · text · gradient · shimmer · slide to unlock</sub>
-
-`CocoaPods` · `Carthage` · [preview GIF](motion-book/AnimatedMaskLabel.gif)
-
 #### [Vortex](https://github.com/twostraws/Vortex)
 twostraws · ★ 1.6K · ⟳ 2026-11 · MIT · tag `1.0.6`
 
@@ -220,6 +211,15 @@ High-performance particle effects for SwiftUI.
 <sub>swiftui · particles · effects · confetti · snow · fireworks</sub>
 
 `▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Vortex.gif) · `.package(url: "https://github.com/twostraws/Vortex", from: "1.0.6")`
+
+#### [AnimatedMaskLabel](https://github.com/jogendra/LoadingShimmer)
+imjog · ★ 1.6K · ⟳ 2022-10 · MIT · tag `1.0.3`
+
+Nice gradient animated label that enable an easy way to add a shimmering effect
+
+<sub>label · text · gradient · shimmer · slide to unlock</sub>
+
+`CocoaPods` · `Carthage` · [preview GIF](motion-book/AnimatedMaskLabel.gif)
 
 #### [Motion (b3ll)](https://github.com/b3ll/Motion)
 b3ll · ★ 1.5K · ⟳ 2024-10 · BSD-2-Clause · tag `v0.1.5`
@@ -276,7 +276,7 @@ younatics · ★ 921 · ⟳ 2026-10 · MIT · tag `2.1.1`
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/Highlighter.gif) · `.package(url: "https://github.com/younatics/Highlighter", from: "2.1.1")`
 
 #### [rive-ios](https://github.com/rive-app/rive-ios)
-rive-app · ★ 863 · ⟳ 2026-11 · MIT · tag `6.31.0`
+rive-app · ★ 864 · ⟳ 2026-12 · MIT · tag `6.31.0`
 
 iOS runtime for Rive
 
@@ -285,7 +285,7 @@ iOS runtime for Rive
 `▶ Live demo in the app` · `SPM` · [preview GIF](motion-book/rive-ios.gif) · `.package(url: "https://github.com/rive-app/rive-ios", from: "6.31.0")`
 
 #### [Liquid](https://github.com/maustinstar/liquid)
-maustinstar · ★ 855 · ⟳ 2024-08 · MIT · tag `v0.0.2`
+maustinstar · ★ 854 · ⟳ 2024-08 · MIT · tag `v0.0.2`
 
 Create a playful backsplash in SwiftUI.
 
@@ -303,7 +303,7 @@ Show the weather effects onto view written in Swift3
 `CocoaPods` · `Carthage` · `Inactive since 2019` · [preview GIF](motion-book/URWeatherView.gif)
 
 #### [AnimateText](https://github.com/jasudev/AnimateText)
-jasudev · ★ 433 · ⟳ 2024-02 · MIT · tag `0.5.0`
+jasudev · ★ 434 · ⟳ 2024-02 · MIT · tag `0.5.0`
 
 This library for animating text. Developed with SwiftUI. This library supports iOS/macOS.
 
@@ -476,13 +476,13 @@ A Material-inspired motion engine for transitions, transforms, and interactive p
 `SPM` · `Inactive since 2020` · `.package(url: "https://github.com/CosmicMind/Motion", from: "3.1.3")`
 
 #### [Transmission](https://github.com/nathantannar4/Transmission)
-nathantannar4 · ★ 1.2K · ⟳ 2026-11 · BSD-2-Clause · tag `3.2.0`
+nathantannar4 · ★ 1.2K · ⟳ 2026-12 · BSD-2-Clause · tag `3.2.1`
 
 Bridges UIKit presentation APIs to a SwiftUI API so you can use presentation controllers, interactive transitions and more.
 
 <sub>swiftui · presentation · transition · modal · uikit bridge · sheet</sub>
 
-`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Transmission.gif) · `.package(url: "https://github.com/nathantannar4/Transmission", from: "3.2.0")`
+`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Transmission.gif) · `.package(url: "https://github.com/nathantannar4/Transmission", from: "3.2.1")`
 
 #### [JTMaterialTransition](https://github.com/johnvuko/JTMaterialTransition)
 jonathantribouharet · ★ 947 · ⟳ 2019-01 · MIT · tag `2.0.3`
@@ -676,7 +676,7 @@ younatics · ★ 645 · ⟳ 2026-10 · MIT · tag `3.1.0`
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/MediaBrowser.gif) · `.package(url: "https://github.com/younatics/MediaBrowser", from: "3.1.0")`
 
 #### [FluidGradient](https://github.com/Cindori/FluidGradient)
-Cindori · ★ 444 · ⟳ 2024-03 · MIT · tag `1.0.0`
+Cindori · ★ 445 · ⟳ 2024-03 · MIT · tag `1.0.0`
 
 A fluid, animated gradient implemented with CoreAnimation and SwiftUI.
 
@@ -705,13 +705,13 @@ RAMAnimatedTabBarController is a Swift module for adding animation to tabbar ite
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/animated-tab-bar.gif) · `.package(url: "https://github.com/Ramotion/animated-tab-bar", from: "5.1.0")`
 
 #### [CYLTabBarController](https://github.com/ChenYilong/CYLTabBarController)
-ChenYilong · ★ 7.1K · ⟳ 2026-11 · MIT · tag `1.99.67`
+ChenYilong · ★ 7.1K · ⟳ 2026-12 · MIT · tag `1.101.0`
 
 Customisable tab bar controller with a raised centre button, badges and animated tab items.
 
 <sub>tabbar · uikit · badge · tab bar · center button · objective-c</sub>
 
-`SPM` · `.package(url: "https://github.com/ChenYilong/CYLTabBarController", from: "1.99.67")`
+`SPM` · `.package(url: "https://github.com/ChenYilong/CYLTabBarController", from: "1.101.0")`
 
 #### [SideMenu](https://github.com/jonkykong/SideMenu)
 jonkykong · ★ 5.8K · ⟳ 2023-02 · MIT · tag `6.5.0`
@@ -806,13 +806,13 @@ CRToast is a library that allows you to easily create notifications that appear 
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/CRToast.gif) · `.package(url: "https://github.com/cruffenach/CRToast", from: "0.0.9")`
 
 #### [PopupView](https://github.com/exyte/PopupView)
-exyte · ★ 4.1K · ⟳ 2026-11 · MIT · tag `5.0.9`
+exyte · ★ 4.1K · ⟳ 2026-12 · MIT · tag `5.0.10`
 
 Toasts and popups library written with SwiftUI
 
 <sub>swiftui · toast · popup · banner · notification</sub>
 
-`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/PopupView.gif) · `.package(url: "https://github.com/exyte/PopupView", from: "5.0.9")`
+`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/PopupView.gif) · `.package(url: "https://github.com/exyte/PopupView", from: "5.0.10")`
 
 #### [PopupDialog](https://github.com/Orderella/PopupDialog)
 Orderella · ★ 4.0K · ⟳ 2024-02 · MIT · tag `1.1.1`
@@ -934,7 +934,7 @@ GSKStretchyHeaderView is an implementation of the stretchy header paradigm as se
 `CocoaPods` · `Carthage` · [preview GIF](motion-book/GSKStretchyHeaderView.gif)
 
 #### [SwiftSpreadsheet](https://github.com/stuffrabbit/SwiftSpreadsheet)
-stuffrabbit · ★ 637 · ⟳ 2019-10 · MIT · tag `1.2.1`
+stuffrabbit · ★ 636 · ⟳ 2019-10 · MIT · tag `1.2.1`
 
 Spreadsheet CollectionViewLayout in Swift. Fully customizable.
 
@@ -943,7 +943,7 @@ Spreadsheet CollectionViewLayout in Swift. Fully customizable.
 `SPM` · `CocoaPods` · `Inactive since 2019` · [preview GIF](motion-book/SwiftSpreadsheet.gif) · `.package(url: "https://github.com/stuffrabbit/SwiftSpreadsheet", from: "1.2.1")`
 
 #### [MMCardView](https://github.com/MillmanY/MMCardView)
-MillmanY · ★ 564 · ⟳ 2021-10 · MIT · tag `1.1.2`
+MillmanY · ★ 563 · ⟳ 2021-10 · MIT · tag `1.1.2`
 
 Custom CollectionView like Wallet App
 
