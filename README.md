@@ -12,7 +12,7 @@
 
 - **People**: browse the list below or the [web catalog](https://younatics.github.io/MotionBook/) with previews.
 - **Agents and tools**: read [`catalog.json`](catalog.json) (schema: [`schema/catalog.schema.json`](schema/catalog.schema.json)) or [`llms.txt`](llms.txt). Everything on this page is generated from that file by `scripts/render.py`.
-- **Freshness**: GitHub numbers refreshed `2026-12-07` by the weekly [refresh workflow](.github/workflows/refresh.yml); 17 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
+- **Freshness**: GitHub numbers refreshed `2026-12-14` by the weekly [refresh workflow](.github/workflows/refresh.yml); 17 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
 
 ## Use it from an agent
 
@@ -276,13 +276,13 @@ younatics · ★ 921 · ⟳ 2026-10 · MIT · tag `2.1.1`
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/Highlighter.gif) · `.package(url: "https://github.com/younatics/Highlighter", from: "2.1.1")`
 
 #### [rive-ios](https://github.com/rive-app/rive-ios)
-rive-app · ★ 864 · ⟳ 2026-12 · MIT · tag `6.31.0`
+rive-app · ★ 866 · ⟳ 2026-12 · MIT · tag `6.32.0`
 
 iOS runtime for Rive
 
 <sub>rive · runtime · vector · animation · state machine · interactive</sub>
 
-`▶ Live demo in the app` · `SPM` · [preview GIF](motion-book/rive-ios.gif) · `.package(url: "https://github.com/rive-app/rive-ios", from: "6.31.0")`
+`▶ Live demo in the app` · `SPM` · [preview GIF](motion-book/rive-ios.gif) · `.package(url: "https://github.com/rive-app/rive-ios", from: "6.32.0")`
 
 #### [Liquid](https://github.com/maustinstar/liquid)
 maustinstar · ★ 854 · ⟳ 2024-08 · MIT · tag `v0.0.2`
@@ -323,7 +323,7 @@ Simply highlight items for your tutorial walkthrough, written in Swift. Gecco me
 ### Transition
 
 #### [Hero](https://github.com/HeroTransitions/Hero)
-lkzhao · ★ 22K · ⟳ 2025-01 · MIT · tag `1.6.4`
+lkzhao · ★ 23K · ⟳ 2025-01 · MIT · tag `1.6.4`
 
 Hero is a library for building iOS view controller transitions. It provides a layer on top of the UIKit's cumbersome transition APIs. Making custom transitions an easy task for developers.
 
@@ -476,13 +476,13 @@ A Material-inspired motion engine for transitions, transforms, and interactive p
 `SPM` · `Inactive since 2020` · `.package(url: "https://github.com/CosmicMind/Motion", from: "3.1.3")`
 
 #### [Transmission](https://github.com/nathantannar4/Transmission)
-nathantannar4 · ★ 1.2K · ⟳ 2026-12 · BSD-2-Clause · tag `3.2.1`
+nathantannar4 · ★ 1.2K · ⟳ 2026-12 · BSD-2-Clause · tag `3.2.2`
 
 Bridges UIKit presentation APIs to a SwiftUI API so you can use presentation controllers, interactive transitions and more.
 
 <sub>swiftui · presentation · transition · modal · uikit bridge · sheet</sub>
 
-`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Transmission.gif) · `.package(url: "https://github.com/nathantannar4/Transmission", from: "3.2.1")`
+`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Transmission.gif) · `.package(url: "https://github.com/nathantannar4/Transmission", from: "3.2.2")`
 
 #### [JTMaterialTransition](https://github.com/johnvuko/JTMaterialTransition)
 jonathantribouharet · ★ 947 · ⟳ 2019-01 · MIT · tag `2.0.3`
@@ -705,13 +705,13 @@ RAMAnimatedTabBarController is a Swift module for adding animation to tabbar ite
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/animated-tab-bar.gif) · `.package(url: "https://github.com/Ramotion/animated-tab-bar", from: "5.1.0")`
 
 #### [CYLTabBarController](https://github.com/ChenYilong/CYLTabBarController)
-ChenYilong · ★ 7.1K · ⟳ 2026-12 · MIT · tag `1.101.0`
+ChenYilong · ★ 7.1K · ⟳ 2026-12 · MIT · tag `1.101.2`
 
 Customisable tab bar controller with a raised centre button, badges and animated tab items.
 
 <sub>tabbar · uikit · badge · tab bar · center button · objective-c</sub>
 
-`SPM` · `.package(url: "https://github.com/ChenYilong/CYLTabBarController", from: "1.101.0")`
+`SPM` · `.package(url: "https://github.com/ChenYilong/CYLTabBarController", from: "1.101.2")`
 
 #### [SideMenu](https://github.com/jonkykong/SideMenu)
 jonkykong · ★ 5.8K · ⟳ 2023-02 · MIT · tag `6.5.0`
@@ -777,7 +777,7 @@ younatics · ★ 1.3K · ⟳ 2026-10 · MIT · tag `4.1.0`
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/YNDropDownMenu.gif) · `.package(url: "https://github.com/younatics/YNDropDownMenu", from: "4.1.0")`
 
 #### [AnimatedTabBar (exyte)](https://github.com/exyte/AnimatedTabBar)
-exyte · ★ 562 · ⟳ 2026-11 · MIT · tag `1.0.1`
+exyte · ★ 561 · ⟳ 2026-11 · MIT · tag `1.0.1`
 
 A tabbar with a number of preset animations written in pure SwiftUI
 
@@ -806,13 +806,13 @@ CRToast is a library that allows you to easily create notifications that appear 
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/CRToast.gif) · `.package(url: "https://github.com/cruffenach/CRToast", from: "0.0.9")`
 
 #### [PopupView](https://github.com/exyte/PopupView)
-exyte · ★ 4.1K · ⟳ 2026-12 · MIT · tag `5.0.10`
+exyte · ★ 4.1K · ⟳ 2026-12 · MIT · tag `5.0.11`
 
 Toasts and popups library written with SwiftUI
 
 <sub>swiftui · toast · popup · banner · notification</sub>
 
-`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/PopupView.gif) · `.package(url: "https://github.com/exyte/PopupView", from: "5.0.10")`
+`▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/PopupView.gif) · `.package(url: "https://github.com/exyte/PopupView", from: "5.0.11")`
 
 #### [PopupDialog](https://github.com/Orderella/PopupDialog)
 Orderella · ★ 4.0K · ⟳ 2024-02 · MIT · tag `1.1.1`
