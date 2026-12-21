@@ -12,7 +12,7 @@
 
 - **People**: browse the list below or the [web catalog](https://younatics.github.io/MotionBook/) with previews.
 - **Agents and tools**: read [`catalog.json`](catalog.json) (schema: [`schema/catalog.schema.json`](schema/catalog.schema.json)) or [`llms.txt`](llms.txt). Everything on this page is generated from that file by `scripts/render.py`.
-- **Freshness**: GitHub numbers refreshed `2026-12-14` by the weekly [refresh workflow](.github/workflows/refresh.yml); 17 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
+- **Freshness**: GitHub numbers refreshed `2026-12-21` by the weekly [refresh workflow](.github/workflows/refresh.yml); 17 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
 
 ## Use it from an agent
 
@@ -42,7 +42,7 @@ Grouped by category, sorted by stars. ★ = GitHub stars · ⟳ = last push · b
 ### Animation
 
 #### [Lottie](https://github.com/airbnb/lottie-ios)
-Airbnb · ★ 27K · ⟳ 2026-11 · Apache-2.0 · tag `4.6.1`
+Airbnb · ★ 27K · ⟳ 2026-12 · Apache-2.0 · tag `4.6.1`
 
 Render After Effects animations natively and keep product motion consistent across screens.
 
@@ -150,7 +150,7 @@ Animated GIF playback for UIImageView with frame caching and memory control.
 `SPM` · `.package(url: "https://github.com/kaishin/Gifu", from: "4.0.1")`
 
 #### [Stellar](https://github.com/AugustRush/Stellar)
-AugustRush · ★ 2.9K · ⟳ 2019-07 · MIT · tag `0.67`
+AugustRush · ★ 3.0K · ⟳ 2019-07 · MIT · tag `0.67`
 
 A fantastic Physical animation library for swift(Not Just Spring !!!), it is base on UIDynamic and extension to it, friendly APIs make you use it or custom your own animation very easily!
 
@@ -276,7 +276,7 @@ younatics · ★ 921 · ⟳ 2026-10 · MIT · tag `2.1.1`
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/Highlighter.gif) · `.package(url: "https://github.com/younatics/Highlighter", from: "2.1.1")`
 
 #### [rive-ios](https://github.com/rive-app/rive-ios)
-rive-app · ★ 866 · ⟳ 2026-12 · MIT · tag `6.32.0`
+rive-app · ★ 868 · ⟳ 2026-12 · MIT · tag `6.32.0`
 
 iOS runtime for Rive
 
@@ -658,7 +658,7 @@ Shiny uses your gyroscope to simulate lighting and motion effects on colors. Wor
 `▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Shiny.gif) · `.package(url: "https://github.com/maustinstar/shiny", from: "0.0.1")`
 
 #### [AIFlatSwitch](https://github.com/cocoatoucher/AIFlatSwitch)
-cocoatoucher · ★ 964 · ⟳ 2022-06 · MIT · tag `1.0.8`
+cocoatoucher · ★ 962 · ⟳ 2022-06 · MIT · tag `1.0.8`
 
 A smooth, nice looking and IBDesignable flat design switch for iOS. Can be used instead of UISwitch. Inspired by Creativedash's Dribbble post
 
@@ -667,7 +667,7 @@ A smooth, nice looking and IBDesignable flat design switch for iOS. Can be used 
 `SPM` · `CocoaPods` · [preview GIF](motion-book/AIFlatSwitch.gif) · `.package(url: "https://github.com/cocoatoucher/AIFlatSwitch", from: "1.0.8")`
 
 #### [MediaBrowser](https://github.com/younatics/MediaBrowser)
-younatics · ★ 645 · ⟳ 2026-10 · MIT · tag `3.1.0`
+younatics · ★ 646 · ⟳ 2026-10 · MIT · tag `3.1.0`
 
 🏞 MediaBrowser can display one or more images or videos by providing either UIImage objects, PHAsset objects, or URLs to library assets, web images/videos or local files. MediaBrowser handles the downloading and caching of photos from the web seamlessly. Photos can be zoomed and panned, and optional (customisable) captions can be displayed. This can also be used to allow the user to select one or more photos using either the grid or main image view.
 
@@ -777,7 +777,7 @@ younatics · ★ 1.3K · ⟳ 2026-10 · MIT · tag `4.1.0`
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/YNDropDownMenu.gif) · `.package(url: "https://github.com/younatics/YNDropDownMenu", from: "4.1.0")`
 
 #### [AnimatedTabBar (exyte)](https://github.com/exyte/AnimatedTabBar)
-exyte · ★ 561 · ⟳ 2026-11 · MIT · tag `1.0.1`
+exyte · ★ 564 · ⟳ 2026-11 · MIT · tag `1.0.1`
 
 A tabbar with a number of preset animations written in pure SwiftUI
 
