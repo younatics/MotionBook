@@ -3885,6 +3885,36 @@
    },
    "live_demo": false,
    "verified": null
+  },
+  {
+   "title": "VoiceComposer",
+   "author": "ivan-magda",
+   "category": "UI",
+   "summary": "A message composer with voice input, animated transcription, a live waveform and particle transitions.",
+   "url": "https://github.com/ivan-magda/swift-voice-composer",
+   "tags": [
+    "uikit",
+    "swiftui",
+    "voice",
+    "dictation",
+    "waveform",
+    "particles"
+   ],
+   "featured": false,
+   "gif": "motion-book/VoiceComposer.gif",
+   "stars": 3,
+   "pushed": "2026-12-24",
+   "license": "MIT",
+   "archived": false,
+   "latest_tag": "1.0.0",
+   "install": {
+    "spm": true,
+    "spm_package": ".package(url: \"https://github.com/ivan-magda/swift-voice-composer\", from: \"1.0.0\")",
+    "cocoapods": false,
+    "carthage": false
+   },
+   "live_demo": false,
+   "verified": null
   }
  ]
 }
