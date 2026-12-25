@@ -1,6 +1,6 @@
 # MotionBook
 
-> Catalog of 112 open-source iOS motion, transition and UI libraries, maintained by younatics. The MotionBook iOS app runs 64 of them live. Stats as of 2026-12-21.
+> Catalog of 113 open-source iOS motion, transition and UI libraries, maintained by younatics. The MotionBook iOS app runs 64 of them live. Stats as of 2026-12-21.
 
 Use catalog.json for structured data (schema in schema/catalog.schema.json). Each entry has stars, last push, license, latest tag, install lines (SPM / CocoaPods / Carthage), a live-demo flag and the Xcode version it was last verified with. Entries with a live demo also carry `usage`: a minimal Swift snippet copied from the demo source, so it compiles against the pinned version; the same snippet is shown under the library below. Every entry has `tags`: plain search words for what the library does (component names, behaviours, look-alikes such as tinder or apple music), listed after the summary.
 
@@ -681,6 +681,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
   )
   ```
 - [PARTagPicker](https://github.com/paulrolfe/PARTagPicker): This pod provides a view controller for choosing and creating tags in the style of wordpress or tumblr. This tag picker was originally used in the Intrepid Pursuits app, Slate. (365 stars, pushed 2019-06-28; CocoaPods, inactive; tags: tags, tag picker, input, chips, text field)
+- [VoiceComposer](https://github.com/ivan-magda/swift-voice-composer): A message composer with voice input, animated transcription, a live waveform and particle transitions. (3 stars, pushed 2026-12-24; SwiftUI, SPM; tags: uikit, swiftui, voice, dictation, waveform, particles)
 
 ### Menu
 
