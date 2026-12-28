@@ -1,6 +1,6 @@
 # MotionBook
 
-> Catalog of 112 open-source iOS motion, transition and UI libraries, maintained by younatics. The MotionBook iOS app runs 64 of them live. Stats as of 2026-12-21.
+> Catalog of 112 open-source iOS motion, transition and UI libraries, maintained by younatics. The MotionBook iOS app runs 64 of them live. Stats as of 2026-12-28.
 
 Use catalog.json for structured data (schema in schema/catalog.schema.json). Each entry has stars, last push, license, latest tag, install lines (SPM / CocoaPods / Carthage), a live-demo flag and the Xcode version it was last verified with. Entries with a live demo also carry `usage`: a minimal Swift snippet copied from the demo source, so it compiles against the pinned version; the same snippet is shown under the library below. Every entry has `tags`: plain search words for what the library does (component names, behaviours, look-alikes such as tinder or apple music), listed after the summary.
 
@@ -16,7 +16,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
 
 ### Animation
 
-- [Lottie](https://github.com/airbnb/lottie-ios): Render After Effects animations natively and keep product motion consistent across screens. (27K stars, pushed 2026-12-18; live demo, SPM; tags: vector, after effects, json, animation, bodymovin, keyframes)
+- [Lottie](https://github.com/airbnb/lottie-ios): Render After Effects animations natively and keep product motion consistent across screens. (27K stars, pushed 2026-12-26; live demo, SPM; tags: vector, after effects, json, animation, bodymovin, keyframes)
   LottieAnimationView plays an exported JSON animation; set loop mode or play a progress range.
   ```swift
   private let animationView = LottieAnimationView()
@@ -101,7 +101,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
   ```
 - [ScrollableGraphView](https://github.com/philackm/ScrollableGraphView): An adaptive scrollable graph view for iOS to visualise simple discrete datasets. Written in Swift. (5.3K stars, pushed 2020-12-02; CocoaPods, Carthage, inactive; tags: chart, graph, line chart, data, visualization, scroll)
 - [Advance](https://github.com/timdonnelly/Advance): A physics-based animation framework for direct manipulation, gestures, and playful interface motion. (4.5K stars, pushed 2022-05-16; SPM, archived; tags: physics, gesture, simulation, spring, interactive, animation engine)
-- [Pow](https://github.com/EmergeTools/Pow): Delightful SwiftUI effects for your app (4.4K stars, pushed 2026-04-13; live demo, SwiftUI, SPM; tags: swiftui, effects, transitions, particles, change effect, animation)
+- [Pow](https://github.com/EmergeTools/Pow): Delightful SwiftUI effects for your app (4.5K stars, pushed 2026-04-13; live demo, SwiftUI, SPM; tags: swiftui, effects, transitions, particles, change effect, animation)
   Change effects fire when a value changes, transitions animate insertion and removal, conditional effects run while a condition holds.
   ```swift
   .changeEffect(.spray(origin: .center) { Image(systemName: "heart.fill").foregroundColor(.red) }, value: likes, isEnabled: isLiked)
@@ -156,7 +156,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
           repetitionInterval: 0.7
       )
   ```
-- [Wave](https://github.com/jtrivedi/Wave): Wave is a spring-based animation engine for iOS and macOS that makes it easy to create fluid, interruptible animations that feel great. (2.4K stars, pushed 2026-03-25; live demo, SPM; tags: spring, gesture, engine, animation engine, interruptible, uikit)
+- [Wave](https://github.com/jtrivedi/Wave): Wave is a spring-based animation engine for iOS and macOS that makes it easy to create fluid, interruptible animations that feel great. (2.4K stars, pushed 2026-12-28; live demo, SPM; tags: spring, gesture, engine, animation engine, interruptible, uikit)
   Spring-animate any view's animator properties; pass the gesture velocity so a release continues the motion.
   ```swift
   private let spring = Spring(dampingRatio: 0.55, response: 0.7)
@@ -252,7 +252,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
       (view as? Highlightable)?.highlight(text: query, normal: normal, highlight: highlight)
   }
   ```
-- [rive-ios](https://github.com/rive-app/rive-ios): iOS runtime for Rive (868 stars, pushed 2026-12-21; live demo, SPM; tags: rive, runtime, vector, animation, state machine, interactive)
+- [rive-ios](https://github.com/rive-app/rive-ios): iOS runtime for Rive (870 stars, pushed 2026-12-28; live demo, SPM; tags: rive, runtime, vector, animation, state machine, interactive)
   RiveViewModel loads a .riv file; its view plays the animation and the model controls playback.
   ```swift
   @StateObject private var logo = RiveViewModel(fileName: "rive_animation_logo", in: .module)
@@ -407,7 +407,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
 
   Button("Dismiss") { coordinator.dismiss() }.buttonStyle(DemoPrimaryButtonStyle())
   ```
-- [JTMaterialTransition](https://github.com/johnvuko/JTMaterialTransition): An iOS transition for controllers based on material design. (947 stars, pushed 2019-01-17; live demo, SPM, CocoaPods, inactive; tags: transition, material design, circular reveal, present, button)
+- [JTMaterialTransition](https://github.com/johnvuko/JTMaterialTransition): An iOS transition for controllers based on material design. (946 stars, pushed 2019-01-17; live demo, SPM, CocoaPods, inactive; tags: transition, material design, circular reveal, present, button)
   Create the transition with the button to animate from, set it as transitioningDelegate with a .custom presentation.
   ```swift
   self.transition = JTMaterialTransition(animatedView: self.presentControllerButton!)
@@ -485,7 +485,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
 - [DKNightVersion](https://github.com/draveness/DKNightVersion): Manage Colors, Integrate Night/Multiple Themes (3.5K stars, pushed 2019-09-03; CocoaPods, Carthage, archived; tags: theme, night mode, dark mode, colors, objective-c)
 - [RazzleDazzle](https://github.com/IFTTT/RazzleDazzle): Create scroll-driven onboarding and storytelling animations without hand-wiring every offset. (3.3K stars, pushed 2023-10-11; CocoaPods; tags: onboarding, scroll, story, walkthrough, keyframes)
 - [Presentation](https://github.com/hyperoslo/Presentation): Looking for the easiest way of presenting something in your iOS app? Then you are in the right place. Presentation will help you make your tutorials, release notes and any kind of animated pages with the minimum amount of effort. (3.1K stars, pushed 2020-06-05; CocoaPods, Carthage, inactive; tags: onboarding, slides, pages, walkthrough, tutorial, presentation)
-- [Inferno](https://github.com/twostraws/Inferno): Metal shaders for SwiftUI. (2.9K stars, pushed 2026-05-17; live demo, SwiftUI, SPM; tags: swiftui, metal, shaders, effects, gpu)
+- [Inferno](https://github.com/twostraws/Inferno): Metal shaders for SwiftUI. (3.0K stars, pushed 2026-05-17; live demo, SwiftUI, SPM; tags: swiftui, metal, shaders, effects, gpu)
   Metal shaders as SwiftUI modifiers: colour effects, distortions, generated fills and shader-driven transitions, driven by a TimelineView clock.
   ```swift
   ("circles", .circles()),
@@ -696,7 +696,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
       self.tabBarItem.badgeValue = nil
   }
   ```
-- [CYLTabBarController](https://github.com/ChenYilong/CYLTabBarController): Customisable tab bar controller with a raised centre button, badges and animated tab items. (7.1K stars, pushed 2026-12-21; SPM; tags: tabbar, uikit, badge, tab bar, center button, objective-c)
+- [CYLTabBarController](https://github.com/ChenYilong/CYLTabBarController): Customisable tab bar controller with a raised centre button, badges and animated tab items. (7.1K stars, pushed 2026-12-28; SPM; tags: tabbar, uikit, badge, tab bar, center button, objective-c)
 - [SideMenu](https://github.com/jonkykong/SideMenu): Simple side menu control for iOS in Swift inspired by Facebook. Right and Left sides. No coding required. iOS 8+. (5.8K stars, pushed 2023-02-09; live demo, SPM, CocoaPods, Carthage; tags: side menu, drawer, navigation, hamburger, menu, storyboard)
   Configure SideMenuManager with the menu navigation controllers, gestures and presentation mode.
   ```swift
@@ -753,7 +753,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
 
   self.view.addSubview(view)
   ```
-- [AnimatedTabBar (exyte)](https://github.com/exyte/AnimatedTabBar): A tabbar with a number of preset animations written in pure SwiftUI (564 stars, pushed 2026-11-06; SwiftUI, SPM; tags: swiftui, tabbar, animation, tab bar, menu)
+- [AnimatedTabBar (exyte)](https://github.com/exyte/AnimatedTabBar): A tabbar with a number of preset animations written in pure SwiftUI (566 stars, pushed 2026-11-06; SwiftUI, SPM; tags: swiftui, tabbar, animation, tab bar, menu)
 
 ### Alert
 
@@ -959,7 +959,7 @@ Use catalog.json for structured data (schema in schema/catalog.schema.json). Eac
   }
   ```
 - [CSStickyHeaderFlowLayout](https://github.com/CSStickyHeaderFlowLayout/CSStickyHeaderFlowLayout): UICollectionView replacement of UITableView. Do even more like Parallax Header, Sticky Section Header. Made for iOS 7. (5.0K stars, pushed 2021-07-17; CocoaPods, Carthage; tags: parallax, sticky header, collection view, layout, header)
-- [Grid (exyte)](https://github.com/exyte/Grid): The most powerful Grid container missed in SwiftUI (2.1K stars, pushed 2026-11-06; live demo, SwiftUI, SPM; tags: swiftui, grid, layout, spans, collection)
+- [Grid (exyte)](https://github.com/exyte/Grid): The most powerful Grid container missed in SwiftUI (2.1K stars, pushed 2026-12-26; live demo, SwiftUI, SPM; tags: swiftui, grid, layout, spans, collection)
   A CSS-style grid: tracks, column spans, flow, dense packing and animated reflow.
   ```swift
   Grid(tracks: [GridTrack](repeating: .fr(1), count: trackCount), spacing: 8) {

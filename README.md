@@ -12,7 +12,7 @@
 
 - **People**: browse the list below or the [web catalog](https://younatics.github.io/MotionBook/) with previews.
 - **Agents and tools**: read [`catalog.json`](catalog.json) (schema: [`schema/catalog.schema.json`](schema/catalog.schema.json)) or [`llms.txt`](llms.txt). Everything on this page is generated from that file by `scripts/render.py`.
-- **Freshness**: GitHub numbers refreshed `2026-12-21` by the weekly [refresh workflow](.github/workflows/refresh.yml); 17 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
+- **Freshness**: GitHub numbers refreshed `2026-12-28` by the weekly [refresh workflow](.github/workflows/refresh.yml); 17 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
 
 ## Use it from an agent
 
@@ -123,7 +123,7 @@ A physics-based animation framework for direct manipulation, gestures, and playf
 `SPM` · `Archived` · `.package(url: "https://github.com/timdonnelly/Advance", from: "3.1.0")`
 
 #### [Pow](https://github.com/EmergeTools/Pow)
-EmergeTools · ★ 4.4K · ⟳ 2026-04 · MIT · tag `1.0.5`
+EmergeTools · ★ 4.5K · ⟳ 2026-04 · MIT · tag `1.0.5`
 
 Delightful SwiftUI effects for your app
 
@@ -177,13 +177,13 @@ SwiftUI Package for Configurable Confetti Animation 🎉
 `▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/ConfettiSwiftUI.gif) · `.package(url: "https://github.com/simibac/ConfettiSwiftUI", from: "3.0.0")`
 
 #### [Wave](https://github.com/jtrivedi/Wave)
-jtrivedi · ★ 2.4K · ⟳ 2026-03 · MIT · tag `0.3.3`
+jtrivedi · ★ 2.4K · ⟳ 2026-12 · MIT · tag `0.4.1`
 
 Wave is a spring-based animation engine for iOS and macOS that makes it easy to create fluid, interruptible animations that feel great.
 
 <sub>spring · gesture · engine · animation engine · interruptible · uikit</sub>
 
-`▶ Live demo in the app` · `SPM` · [preview GIF](motion-book/Wave.gif) · `.package(url: "https://github.com/jtrivedi/Wave", from: "0.3.3")`
+`▶ Live demo in the app` · `SPM` · [preview GIF](motion-book/Wave.gif) · `.package(url: "https://github.com/jtrivedi/Wave", from: "0.4.1")`
 
 #### [RQShineLabel](https://github.com/zipme/RQShineLabel)
 zipme · ★ 1.9K · ⟳ 2023-12 · MIT · tag `1.0.0`
@@ -276,13 +276,13 @@ younatics · ★ 921 · ⟳ 2026-10 · MIT · tag `2.1.1`
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/Highlighter.gif) · `.package(url: "https://github.com/younatics/Highlighter", from: "2.1.1")`
 
 #### [rive-ios](https://github.com/rive-app/rive-ios)
-rive-app · ★ 868 · ⟳ 2026-12 · MIT · tag `6.32.0`
+rive-app · ★ 870 · ⟳ 2026-12 · MIT · tag `6.32.1`
 
 iOS runtime for Rive
 
 <sub>rive · runtime · vector · animation · state machine · interactive</sub>
 
-`▶ Live demo in the app` · `SPM` · [preview GIF](motion-book/rive-ios.gif) · `.package(url: "https://github.com/rive-app/rive-ios", from: "6.32.0")`
+`▶ Live demo in the app` · `SPM` · [preview GIF](motion-book/rive-ios.gif) · `.package(url: "https://github.com/rive-app/rive-ios", from: "6.32.1")`
 
 #### [Liquid](https://github.com/maustinstar/liquid)
 maustinstar · ★ 854 · ⟳ 2024-08 · MIT · tag `v0.0.2`
@@ -485,7 +485,7 @@ Bridges UIKit presentation APIs to a SwiftUI API so you can use presentation con
 `▶ Live demo in the app` · `SwiftUI` · `SPM` · [preview GIF](motion-book/Transmission.gif) · `.package(url: "https://github.com/nathantannar4/Transmission", from: "3.2.2")`
 
 #### [JTMaterialTransition](https://github.com/johnvuko/JTMaterialTransition)
-jonathantribouharet · ★ 947 · ⟳ 2019-01 · MIT · tag `2.0.3`
+jonathantribouharet · ★ 946 · ⟳ 2019-01 · MIT · tag `2.0.3`
 
 An iOS transition for controllers based on material design.
 
@@ -577,7 +577,7 @@ Looking for the easiest way of presenting something in your iOS app? Then you ar
 `CocoaPods` · `Carthage` · `Inactive since 2020` · [preview GIF](motion-book/Presentation.gif)
 
 #### [Inferno](https://github.com/twostraws/Inferno)
-twostraws · ★ 2.9K · ⟳ 2026-05 · MIT · tag `1.1.0`
+twostraws · ★ 3.0K · ⟳ 2026-05 · MIT · tag `1.1.0`
 
 Metal shaders for SwiftUI.
 
@@ -777,7 +777,7 @@ younatics · ★ 1.3K · ⟳ 2026-10 · MIT · tag `4.1.0`
 `▶ Live demo in the app` · `SPM` · `CocoaPods` · `Carthage` · [preview GIF](motion-book/YNDropDownMenu.gif) · `.package(url: "https://github.com/younatics/YNDropDownMenu", from: "4.1.0")`
 
 #### [AnimatedTabBar (exyte)](https://github.com/exyte/AnimatedTabBar)
-exyte · ★ 564 · ⟳ 2026-11 · MIT · tag `1.0.1`
+exyte · ★ 566 · ⟳ 2026-11 · MIT · tag `1.0.1`
 
 A tabbar with a number of preset animations written in pure SwiftUI
 
@@ -916,7 +916,7 @@ UICollectionView replacement of UITableView. Do even more like Parallax Header, 
 `CocoaPods` · `Carthage` · [preview GIF](motion-book/CSStickyHeaderFlowLayout.gif)
 
 #### [Grid (exyte)](https://github.com/exyte/Grid)
-exyte · ★ 2.1K · ⟳ 2026-11 · MIT · tag `1.5.0`
+exyte · ★ 2.1K · ⟳ 2026-12 · MIT · tag `1.5.0`
 
 The most powerful Grid container missed in SwiftUI
 
