@@ -3,16 +3,16 @@
 [![Platform](https://img.shields.io/badge/platform-iOS-green.svg?style=flat)](https://developer.apple.com/ios/)
 ![Language](https://img.shields.io/badge/language-Swift-brightgreen.svg?style=flat)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg?style=flat)](LICENSE)
-[![Catalog](https://img.shields.io/badge/catalog-113%20libraries-ee165b.svg?style=flat)](catalog.json)
+[![Catalog](https://img.shields.io/badge/catalog-114%20libraries-ee165b.svg?style=flat)](catalog.json)
 [![Refresh](https://github.com/younatics/MotionBook/actions/workflows/refresh.yml/badge.svg)](https://github.com/younatics/MotionBook/actions/workflows/refresh.yml)
 
 <a href="https://apps.apple.com/app/id1205163580"><img src="Images/appstore.png" width="170" height="58" alt="Download on the App Store"></a>
 
-**113 open-source motion, transition and UI libraries for iOS**, with the real thing running inside the [MotionBook app](https://apps.apple.com/app/id1205163580) for 64 of them. Every entry carries its GitHub stars, last push, license, latest tag, how to install it (Swift Package Manager / CocoaPods / Carthage) and, for the live ones, the Xcode version it was last built and run with.
+**114 open-source motion, transition and UI libraries for iOS**, with the real thing running inside the [MotionBook app](https://apps.apple.com/app/id1205163580) for 64 of them. Every entry carries its GitHub stars, last push, license, latest tag, how to install it (Swift Package Manager / CocoaPods / Carthage) and, for the live ones, the Xcode version it was last built and run with.
 
 - **People**: browse the list below or the [web catalog](https://younatics.github.io/MotionBook/) with previews.
 - **Agents and tools**: read [`catalog.json`](catalog.json) (schema: [`schema/catalog.schema.json`](schema/catalog.schema.json)) or [`llms.txt`](llms.txt). Everything on this page is generated from that file by `scripts/render.py`.
-- **Freshness**: GitHub numbers refreshed `2026-12-28` by the weekly [refresh workflow](.github/workflows/refresh.yml); 18 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
+- **Freshness**: GitHub numbers refreshed `2026-12-28` by the weekly [refresh workflow](.github/workflows/refresh.yml); 19 SwiftUI-era libraries, 32 marked inactive (no push since 2021) or archived.
 
 ## Use it from an agent
 
@@ -37,7 +37,7 @@ python3 scripts/render.py
 
 Grouped by category, sorted by stars. ★ = GitHub stars · ⟳ = last push · badges: ▶ live in the app, SwiftUI, SPM, CocoaPods, Carthage, Archived / Inactive.
 
-[Animation](#animation) (31) · [Transition](#transition) (19) · [UI](#ui) (23) · [Menu](#menu) (10) · [Alert](#alert) (11) · [Collection View](#collection-view) (7) · [Table View](#table-view) (5) · [Indicator](#indicator) (7)
+[Animation](#animation) (32) · [Transition](#transition) (19) · [UI](#ui) (23) · [Menu](#menu) (10) · [Alert](#alert) (11) · [Collection View](#collection-view) (7) · [Table View](#table-view) (5) · [Indicator](#indicator) (7)
 
 ### Animation
 
@@ -319,6 +319,15 @@ Simply highlight items for your tutorial walkthrough, written in Swift. Gecco me
 <sub>tutorial · walkthrough · spotlight · highlight · onboarding · coach mark</sub>
 
 `CocoaPods` · `Carthage` · `Inactive since 2020` · [preview GIF](motion-book/Gecco.gif)
+
+#### [Stagger](https://github.com/ivan-magda/swiftui-stagger-animation)
+ivan-magda · ★ 9 · ⟳ 2026-12 · MIT · tag `1.1.0`
+
+Staggered entrance animations for SwiftUI views.
+
+<sub>swiftui · stagger · cascade · entrance · grid · delay</sub>
+
+`SwiftUI` · `SPM` · [preview GIF](motion-book/Stagger.gif) · `.package(url: "https://github.com/ivan-magda/swiftui-stagger-animation", from: "1.1.0")`
 
 ### Transition
 

@@ -3887,6 +3887,36 @@
    "verified": null
   },
   {
+   "title": "Stagger",
+   "author": "ivan-magda",
+   "category": "Animation",
+   "summary": "Staggered entrance animations for SwiftUI views.",
+   "url": "https://github.com/ivan-magda/swiftui-stagger-animation",
+   "tags": [
+    "swiftui",
+    "stagger",
+    "cascade",
+    "entrance",
+    "grid",
+    "delay"
+   ],
+   "featured": false,
+   "gif": "motion-book/Stagger.gif",
+   "stars": 9,
+   "pushed": "2026-12-29",
+   "license": "MIT",
+   "archived": false,
+   "latest_tag": "1.1.0",
+   "install": {
+    "spm": true,
+    "spm_package": ".package(url: \"https://github.com/ivan-magda/swiftui-stagger-animation\", from: \"1.1.0\")",
+    "cocoapods": false,
+    "carthage": false
+   },
+   "live_demo": false,
+   "verified": null
+  },
+  {
    "title": "VoiceComposer",
    "author": "ivan-magda",
    "category": "UI",
